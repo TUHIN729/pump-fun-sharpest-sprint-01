@@ -1,5 +1,6 @@
 # Second-Wave Scalpel
 
+![make.fun bounty](https://make.fun/badge/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3.svg)
 ![GitHub stars](https://img.shields.io/github/stars/TUHIN729/pump-fun-sharpest-sprint-01?style=flat)
 ![GitHub forks](https://img.shields.io/github/forks/TUHIN729/pump-fun-sharpest-sprint-01?style=flat)
 ![GitHub last commit](https://img.shields.io/github/last-commit/TUHIN729/pump-fun-sharpest-sprint-01?style=flat)
